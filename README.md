@@ -87,3 +87,7 @@ eslint main.ts
 - Bump `manifest.json` and `versions.json`.
 - Build with `npm run build`.
 - Upload `main.js`, `manifest.json`, `styles.css` as release assets.
+
+## License
+
+MIT. See `LICENSE`.
