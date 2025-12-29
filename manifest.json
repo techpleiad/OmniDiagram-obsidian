@@ -1,0 +1,9 @@
+{
+	"id": "plantuml-viewer",
+	"name": "PlantUML Viewer",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Render .puml files directly in Obsidian using a PlantUML server or local jar.",
+	"author": "Fracon",
+	"isDesktopOnly": false
+}
